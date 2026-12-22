@@ -1,0 +1,7 @@
+{
+  "transition_ms": 1500,
+  "settle_ms": 220,
+  "canvas_height": 1080,
+  "loop_video": false,
+  "screens": []
+}
